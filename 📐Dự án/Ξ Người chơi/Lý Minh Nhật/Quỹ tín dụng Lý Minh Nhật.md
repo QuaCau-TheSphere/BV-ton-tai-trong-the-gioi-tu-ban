@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2025-08-21T09:20
-updated: 2026-11-06T16:14
+updated: 2026-11-21T14:19
 aliases:
   - nhờ Nhật đứng tên
   - Các khoản tài sản và khoản nợ Nhật đứng tên (phiên bản cho bạn bè)
@@ -30,11 +30,14 @@ Các tiền từ điểm tín dụng thì mọi người tự quản lý. Tiền
 Nếu Nhật thấy có người cần tiền gấp hơn thì có thể sẽ đòi lại để cho người cần gấp hơn đó
 
 ## Các khoản tiền cho mượn
-- Thịnh: 5tr + nửa chỉ vàng + 500k
+### Thịnh
+Bắt đầu: mượn 5tr, nửa chỉ vàng, 500k
+[[19-11-2026]]: trả 200k
+
+Còn thiếu: 5tr + nửa chỉ vàng + 300k
 
 ## Các khoản vay đứng tên/bảo lãnh
 ### Ngân hàng và công ty tài chính
-
 | Khoản vay                                                                                               | Người vay | Hạn mức | Ngày giải ngân |
 | ------------------------------------------------------------------------------------------------------- | --------- | ------- | -------------- |
 | [SeaBank GRB Elite](https://www.seabank.com.vn/ca-nhan/the/the-tin-dung-quoc-te/the-tin-dung-brg-elite) | Thịnh     | 30tr    |                |
@@ -47,16 +50,16 @@ Nếu Nhật thấy có người cần tiền gấp hơn thì có thể sẽ đ�
 Dòng tiền cụ thể nửa cuối năm 2025. Đơn vị: 1,000 đ.
 
 ## Điểm tín dụng
-|            | Điểm | Hạng | Bách phân vị |
+| Ngày chấm  | Điểm | Hạng | Bách phân vị |
 | ---------- | ---- | ---- | ------------ |
 | 26/5/2025  | 635  | 2    | 88           |
 | 31/12/2025 | 635  | 2    | 89           |
 | 23/6/2026  | 576  | 5    | 38           |
+| 22/10/2026 | 576  | 5    | 39           |
 
 ![](https://i.vgy.me/KFVp30.png)
 
 ## Các khoản đã xong, hết hiệu lực
-
 ### Tài sản đứng tên 
 
 | Tài sản                                    | Giá trị      | Ngày hiệu lực | Người trả tiền |

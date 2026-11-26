@@ -1,6 +1,6 @@
 ---
-created: 2025-03-21T22:15
-updated: 2026-09-23T13:11
+created: 2026-11-26T17:28
+updated: 2026-11-26T17:29
 share: true
 aliases:
   - ip proxy vpn
@@ -17,3 +17,5 @@ Thuê IP cư dân từ các quốc gia khác: [Buy Proxies: Mobile and Residenti
 [[Phạt từ 40tr khi cho thuê, mượn tài khoản thanh toán|Luật phạt từ 40tr khi cho thuê, mượn tài khoản ngân hàng]]
 
 [Buysellacc.com Mua - Bán - Hợp tác](https://buysellacc.com)
+
+Trước đây có trang [ViOTP](https://viotp.com/) chuyên cho thuê Sim OTP SMS nhưng giờ đã chết 

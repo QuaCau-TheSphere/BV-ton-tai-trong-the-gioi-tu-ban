@@ -1,6 +1,6 @@
 ---
 share: true
-updated: 2026-10-26T19:59
+updated: 2026-11-24T21:28
 created: 2026-04-24T23:19
 ---
 ## Vcil gửi 23/4/2026
@@ -356,3 +356,9 @@ Không nghĩ là nên hỗ trợ những nơi không minh bạch và không th�
 
 Các bạn hay nói về sở hữu chung. Nay tại sao lại nói là của riêng các bạn?
 [[Sở hữu chung không phải là sở hữu riêng và cũng không phải là sở hữu công]]
+
+Cảm ơn các bạn đã mời tham gia lại, nhưng vẫn còn sự chưa đảm bảo minh bạch và giải trình. Việc đó được thể hiện qua việc giải thích đầy đủ và hợp lý các câu hỏi mình đã, đang và sẽ hỏi. Còn chưa làm được thì chưa phải là 
+
+Xung quanh vẫn có những người bạn chung, vẫn có thể Mình vẫn có thể đóng góp cho nhau bằng những
+
+Trước khi FSF (hoặc những người) đề xuất khái niệm đó thì khái niệm đó không tồn tại. 

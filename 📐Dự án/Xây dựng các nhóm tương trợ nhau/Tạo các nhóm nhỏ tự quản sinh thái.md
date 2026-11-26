@@ -1,6 +1,6 @@
 ---
 share: true
-updated: 2026-07-27T02:26
+updated: 2026-11-26T17:08
 created: 2025-12-25T17:50
 ---
 Khái niệm:: 
@@ -19,4 +19,4 @@ Phải vượt qua mối quan hệ hôn nhân gia đình, mà thành lập nhữ
 
 Mọi ý tưởng có thể thất bại, nhưng vấn đề là ta đã dám làm ấy
 
-Nguồn:: 
+Nguồn:: [[PNTT]]

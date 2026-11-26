@@ -1,7 +1,7 @@
 ---
 share: true
 created: 2024-09-12T22:14
-updated: 2026-10-29T21:45
+updated: 2026-11-26T17:38
 ---
 Mô tả công việc:: Đi học làm đại lý nhân thọ
 Số tiền kiếm được:: Sinh từ năm 2001 trở đi thì được 900k, sinh trước năm 2000 thì được 2tr
@@ -36,7 +36,7 @@ Số tiền kiếm được:: Sinh từ năm 2001 trở đi thì được 900k, 
 
 Xem thêm:: [[Chính sách đại lý]]
 
-![[Lịch đào tạo Bảo Việt.png]]
+![[Lịch đào tạo Bảo Việt 12-2026.png]]
 
 Số tiền đầu tư:: 0
 Số tiền đặt cọc:: 0

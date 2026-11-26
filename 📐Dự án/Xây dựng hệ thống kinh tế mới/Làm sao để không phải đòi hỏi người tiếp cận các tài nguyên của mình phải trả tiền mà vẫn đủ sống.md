@@ -1,6 +1,6 @@
 ---
 share: true
-updated: 2026-10-25T17:45
+updated: 2026-11-27T19:45
 created: 2026-10-20T21:15
 title: Làm sao để không phải đòi hỏi người tiếp cận các tài nguyên của mình phải trả tiền mà vẫn đảm bảo các nhu cầu của mình được đáp ứng?
 description: Làm sao để tham gia vào kinh tế quà tặng mà vẫn đủ sống?
@@ -28,7 +28,7 @@ Trường hợp đầu tiên thì không nói làm gì. Trong trường hợp th
 
 Tới khi tìm ra được rồi thì sự trao đổi, hợp tác mới bắt đầu. Để rút gọn thời gian tìm hiểu về nhau, bạn nên viết ra các nhu cầu của mình, và người muốn tiếp cận tài nguyên của bạn cũng nên viết ra các nguồn lực họ có hoặc các công việc họ có thể đáp ứng, rồi đưa cho nhau đọc. Trong trường hợp 3, bạn còn phải đi tìm người muốn đọc các nhu cầu của bạn, hoặc có trong tay một kho dữ liệu các nguồn lực của nhiều người, mà việc sử dụng các nguồn lực đó không đòi hỏi bạn phải trả tiền.
 
-Vấn đề này có thể được giải quyết bằng việc tham gia vào [các dự án kết nối nhu cầu, nguồn lực](https://nhucầu.quảcầu.cc/9%20Tài%20liệu/Các%20dự%20án%20kết%20nối%20nhu%20cầu,%20nguồn%20lực?utm_source=Vault+B+Tư+bản+và+các+hình+thái+kinh+tế+thay+thế+(Dự+án)&utm_medium=Vault&utm_campaign=A1&utm_content=📐Dự+án%2FXây+dựng+hệ+thống+kinh+tế+mới%2FLàm+sao+để+không+phải+đòi+hỏi+người+tiếp+cận+các+nguồn+lực+của+mình+phải+trả+tiền.md&utm_term=). Mỗi người trong đó sẽ chia sẻ dữ liệu cho nhau về các nhu cầu, nguồn lực của mình.
+Vấn đề này có thể được giải quyết qua việc [[Xây dựng các nhóm tương trợ nhau]], hoặc tham gia vào [các dự án kết nối nhu cầu, nguồn lực](https://nhucầu.quảcầu.cc/9%20Tài%20liệu/Các%20dự%20án%20kết%20nối%20nhu%20cầu,%20nguồn%20lực?utm_source=Vault+B+Tư+bản+và+các+hình+thái+kinh+tế+thay+thế+(Dự+án)&utm_medium=Vault&utm_campaign=A1&utm_content=📐Dự+án%2FXây+dựng+hệ+thống+kinh+tế+mới%2FLàm+sao+để+không+phải+đòi+hỏi+người+tiếp+cận+các+nguồn+lực+của+mình+phải+trả+tiền.md&utm_term=). Mỗi người trong đó sẽ chia sẻ dữ liệu cho nhau về các nhu cầu, nguồn lực của mình.
 
 Trong trường hợp bạn thấy các dự án này chưa đạt đủ quy mô cần thiết để đảm bảo được việc sẽ luôn tìm được người có khả năng và sẵn sàng đáp ứng các nhu cầu của bạn mà không cần được trả tiền, nhưng hiện tại bạn cũng chưa cần phải có tiền gấp, thì bạn có thể xem [[Làm sao để kiếm tiền từ các tài nguyên không mất đi khi đưa cho người khác#Xây dựng cộng đồng|Làm sao để kiếm tiền từ việc xây dựng cộng đồng?]]
 

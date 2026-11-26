@@ -1,11 +1,11 @@
 ---
 share: true
-updated: 2026-10-26T19:39
+updated: 2026-11-18T19:40
 aliases:
   - làng sinh thái ở Việt Nam
 created: 2025-12-25T16:42
 ---
-[[Nông dân bị cuốn vào chuỗi cung ứng hiện đại, gặp biến động môi trường khó lường, dù đang gánh trên vai những nhiệm vụ trọng yếu]]. Nông nghiệp sinh thái muốn giải quyết triệt để các vấn đề này. Ở Việt Nam có nhiều nhóm muốn làm điều đó. Ở đây chỉ liệt kê những dự án kết nối, hỗ trợ các nhóm đó mà mình biết.
+[[Nông dân bị cuốn vào chuỗi cung ứng hiện đại, gặp biến động môi trường khó lường, dù đang gánh trên vai những nhiệm vụ trọng yếu]]. Nông nghiệp sinh thái muốn giải quyết triệt để các vấn đề này. Ở Việt Nam có nhiều nhóm muốn làm điều đó. Ở đây chỉ liệt kê những dự án kết nối, hỗ trợ các nhóm đó mà bọn mình biết.
 
 Lưu ý rằng:
 - [[Nông nghiệp hữu cơ chỉ là một cách khác để duy trì tư duy công nghiệp]]

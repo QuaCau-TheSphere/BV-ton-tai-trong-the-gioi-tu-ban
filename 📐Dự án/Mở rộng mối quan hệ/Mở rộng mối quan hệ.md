@@ -20,7 +20,7 @@ Làm sao để tin được nhau?
 [[Tổ chức các buổi thảo luận, giới thiệu ý tưởng]]
 
 ## Tạo hoạt động để cùng làm với nhau. Xây dựng cộng đồng
-làm [[Mạng kết nối nhu cầu]]
+làm [[Xây dựng các nhóm tương trợ nhau]]
 Có thể mở một nhóm chat để giao lưu với nhau trước
 Xây dựng nhóm chat
 

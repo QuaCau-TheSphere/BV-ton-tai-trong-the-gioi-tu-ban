@@ -1,11 +1,29 @@
 ---
-updated: 2026-07-27T02:26
+updated: 2026-11-21T14:20
 share: false
 created: 2025-08-29T22:10
 ---
+Em nghĩ người ta hiểu từ chết, tự tử nghĩa là gì?
+Khi nói là qua để trả hết nợ rồi chết thì ý em là gì?
+uống thuốc các kiểu 
+Thấy không khác gì chết? Có thấy nói vậy là gây nhầm lẫn không?
+Tại sao lại thấy mất thời gian? Không muốn đâu có nghĩa là tức giận?
+Liên quan và không liên quan
+Tại sao thấy là ko nghĩ về nó không vấn đề gì 
+Nếu chỉ muốn kiểm tra xem anh có đc cấp hay ko thì sao lại hối bên chỗ kula nhiều vậy?
+Vì sao sự thấy ý nghĩa của em lại phụ thuộc vào người khác?
+
+thấy có 2 mức:
+- bên kia có lợi mà mình thì ko thì 
+- được hưởng lợi từ hệ thống, thấy có trách nhiệm san sẻ
+
+Cũng chỉ kéo dài thời gian, để hy vọng có một sự bứt phá nào đó.
+
+---
+
 ## Câu hỏi
 - Không có sao kê? 
-- Tại sao lại cần lý do nếu người ta muốn ẩn danh? 
+- Tại sao lại cần lý do nếu người ta muốn ẩn danh? Trong khi mình muốn ẩn danh?
 - Tại sao thảo luận với nhau thì không vấn đề gì, nhưng đăng hồ sơ lên cho coi thì lại ko đc? 
 - Nếu làm với ai chỉ biết người đó thì coi như một người đại diện ra là được? 
 - Làm vì người khác. Thêm giới thiệu chương trình sẽ giúp họ vì người khác hơn? 
@@ -44,4 +62,5 @@ Ngoài ra:
 
 Đi tư vấn luật sư?
 Vụ vcb sao không nói chuyện trực tiepes với Trí được?
+
 

@@ -36,7 +36,7 @@ Còn không thì chắc gọi là chỉ thấy cây mà không thấy rừng. Vi
 - Không đi bán hàng nữa. Lúc đó sẽ không cần phải làm mọi người biết đến mình bằng mọi giá như thế này nữa
 - Xây dựng đội ngũ hỗ trợ mình, để bạn chỉ tập trung vào việc viết bài có chất lượng, hoặc có người viết bài chất lượng nhưng do bạn đứng tên làm tác giả (ghostwriting) 
 - Tự động hoá những thứ nhiều người quan tâm
-- Tham gia xây dựng [[Mạng kết nối nhu cầu]]
+- Tham gia xây dựng [[Xây dựng các nhóm tương trợ nhau]]
 
 Để tự bảo vệ bản thân, hãy đọc bài [[Chặn rác, chống thiết kế trục lợi]]. Nhưng có lẽ hay hơn cả, là đừng xem họ là kẻ thù, mà hãy là một người bạn với họ. Hãy vẫn tiếp tục giúp đỡ họ, kể cả khi họ không trả tiền. Cùng thảo luận với họ về [[📜Tài nguyên/Ý tưởng kiếm tiền/Ý tưởng/Ý tưởng|các ý tưởng kiếm tiền]], giúp họ [[💸Hình thức kiếm tiền/Thiếu liêm chính. Phạm pháp/Cách thực hiện/Làm kết quả ảo/Các công việc/Gian lận công ty|chạy chỉ tiêu]], [[Tạo thu nhập thụ động]], [[Mở rộng mối quan hệ]], [[chọn sản phẩm phù hợp]], [[xây dựng công đoàn]]. Như vậy họ sẽ không thấy mình đang trục lợi họ, mà chỉ muốn nâng đỡ họ. Họ sẽ không có lý do để xù mình.
 

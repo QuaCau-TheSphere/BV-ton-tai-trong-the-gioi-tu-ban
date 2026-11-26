@@ -1,20 +1,20 @@
 {
   "main": {
-    "id": "8bf0e571c91c50a9",
+    "id": "30734c7480d2ebae",
     "type": "split",
     "children": [
       {
-        "id": "ee57d9e3774dcb74",
+        "id": "10601ee8db40dd5f",
         "type": "tabs",
         "children": [
           {
-            "id": "5b2301e1a359c044",
+            "id": "9c782e823c7ed96f",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "🏛️Thể chế, chính sách công, quản trị nhà nước ở Việt Nam/Hệ thống luật pháp/Dân sự/Quan hệ nhân thân không tính được thành tiền và không thể chuyển giao, nhưng một số quan hệ nhân thân gắn với tài sản hoặc được luật cho phép chuyển giao.md",
-                "mode": "source",
+                "file": "📐Dự án/Xây dựng các nhóm tương trợ nhau/Xây dựng các nhóm tương trợ nhau.md",
+                "mode": "preview",
                 "source": true,
                 "backlinks": true,
                 "backlinkOpts": {
@@ -28,73 +28,24 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Quan hệ nhân thân không tính được thành tiền và không thể chuyển giao, nhưng một số quan hệ nhân thân gắn với tài sản hoặc được luật cho phép chuyển giao"
-            }
-          },
-          {
-            "id": "6891f56973706e5b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "📜Tài nguyên/Chọn sản phẩm phù hợp/Bảo hiểm nhân thọ/Bảo hiểm nhân thọ.md",
-                "mode": "source",
-                "source": true,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Bảo hiểm nhân thọ"
-            }
-          },
-          {
-            "id": "f7a8383fde4bfa81",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Ξ Meta/Bản mẫu/Ghi chú chung chung.md",
-                "mode": "source",
-                "source": true,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Ghi chú chung chung"
+              "title": "Xây dựng các nhóm tương trợ nhau"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
   },
   "left": {
-    "id": "2d8f307e38e31876",
+    "id": "6582ef188d2bd5e0",
     "type": "split",
     "children": [
       {
-        "id": "48b0ccac391536af",
+        "id": "b15cb1207791dc1e",
         "type": "tabs",
         "children": [
           {
-            "id": "776a43425fc4ec1e",
+            "id": "b3ebaac2956353dd",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -109,15 +60,15 @@
             }
           },
           {
-            "id": "0ef979fa3da220f9",
+            "id": "aa8a64b0800f2575",
             "type": "leaf",
             "state": {
               "type": "search",
               "state": {
-                "query": "\"hệ quả luận\"",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
-                "collapseAll": true,
+                "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical"
               },
@@ -126,37 +77,39 @@
             }
           },
           {
-            "id": "a13cf94dec68cc87",
+            "id": "d53a70fbdab37a33",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 299.0040512084961
+    "width": 300,
+    "collapsed": true
   },
   "right": {
-    "id": "058d2be84526927e",
+    "id": "d2a33ed5fbe8a3c4",
     "type": "split",
     "children": [
       {
-        "id": "728331c0ed2f1d97",
+        "id": "abdfa86fa6b6b75a",
         "type": "tabs",
         "children": [
           {
-            "id": "dcec014384cb2a9e",
+            "id": "f9f42d4c31311fff",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "🏛️Thể chế, chính sách công, quản trị nhà nước ở Việt Nam/Hệ thống luật pháp/Dân sự/Nhặt được đồ không xác định được chủ/Người chiếm hữu không có căn cứ pháp luật nhưng ngay tình, công khai trong nhiều năm thì có thể trở thành chủ sở hữu. Nhưng nếu có căn cứ pháp luật thì không.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -170,61 +123,35 @@
             }
           },
           {
-            "id": "b0d685f03805e1d1",
+            "id": "fdedb25e0a590180",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "⚡Hiểu biết sâu/Kiếm tiền/Di cư.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Di cư"
+              "title": "Outgoing links"
             }
           },
           {
-            "id": "30b982237b07c592",
+            "id": "af65e3756d541e4b",
             "type": "leaf",
             "state": {
               "type": "tag",
               "state": {
                 "sortOrder": "frequency",
-                "useHierarchy": true
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-tags",
               "title": "Tags"
             }
           },
           {
-            "id": "3654ebe218592e69",
-            "type": "leaf",
-            "state": {
-              "type": "outline",
-              "state": {
-                "file": "⚡Hiểu biết sâu/Phát triển bền vững. Các nền kinh tế thay thế/Cộng đồng có chủ đích/Cộng đồng có chủ đích.md",
-                "followCursor": false,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-list",
-              "title": "Outline of Cộng đồng có chủ đích"
-            }
-          },
-          {
-            "id": "32a1c2ee2f5736c2",
-            "type": "leaf",
-            "state": {
-              "type": "footnotes",
-              "state": {
-                "file": "Người có tư duy tổng bằng 0 cao hơn thường ủng hộ các cơ chế phân phối lại thu nhập, chính sách ưu đãi theo chủng tộc/Người có tư duy tổng bằng 0 cao hơn thường ủng hộ các cơ chế phân phối lại thu nhập, chính sách ưu đãi theo chủng tộc hoặc giới, và chính sách hạn chế nhập cư.md"
-              },
-              "icon": "lucide-file-signature",
-              "title": "Footnotes"
-            }
-          },
-          {
-            "id": "6d8fde17f2319ab4",
+            "id": "2ad70e8a97f52c58",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -236,6 +163,20 @@
               "icon": "lucide-archive",
               "title": "All properties"
             }
+          },
+          {
+            "id": "a7412e9b6fb42e58",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
           }
         ]
       }
@@ -246,70 +187,55 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "bases:Create new base": true,
-      "daily-notes:Open today's daily note": true,
-      "switcher:Open quick switcher": true,
-      "graph:Open graph view": true,
-      "canvas:Create new canvas": true,
-      "command-palette:Open command palette": true,
-      "obsidian-excalidraw-plugin:New drawing": true,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
       "hledger-notes:Add hledger entry": false,
       "darlal-switcher-plus:Open in Headings Mode": false,
       "darlal-switcher-plus:Open Symbols for the active editor": false,
       "schema-refactor:Open Schema Refactor": false,
-      "templater-obsidian:Templater": true,
+      "templater-obsidian:Templater": false,
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "f7a8383fde4bfa81",
+  "active": "9c782e823c7ed96f",
   "lastOpenFiles": [
-    "Ξ Meta/Bản mẫu/Ghi chú được trích.md",
-    "Ξ Meta/Bản mẫu/Ghi chú thư mục.md",
-    "Ξ Meta/Bản mẫu/Khái niệm.md",
-    "Ξ Meta/Khái niệm/Giai cấp. Phát triển bền vững/Công đoàn.md",
-    "Ξ Meta/Bản mẫu/Ghi chú chung chung.md",
-    "Ξ Meta/Bản mẫu/Ý tưởng kiếm tiền/Ý tưởng kinh doanh.md",
-    "Ξ Meta/Bản mẫu/Ý tưởng kiếm tiền/Công việc thời vụ.md",
-    "Ξ Meta/Bản mẫu/Quang cảnh thị trường/5 Tên chương trình.md",
-    "Ξ Meta/Bản mẫu/Quang cảnh thị trường/4 Loại chương trình.md",
-    "Ξ Meta/Bản mẫu/Quang cảnh thị trường/3 Tính năng.md",
-    "Ξ Meta/Bản mẫu/Quang cảnh thị trường/2 Yêu cầu đầu vào.md",
-    "Ξ Meta/Bản mẫu/Quang cảnh thị trường/1 Nhu cầu người dùng.md",
-    "Ξ Meta/Bản mẫu/Dự án/Phiếu phỏng vấn.md",
-    "Ξ Meta/Bản mẫu/Dự án/Mục tiêu và câu hỏi phỏng vấn.md",
-    "Ξ Meta/Bản mẫu/Dịch vụ/Ngân hàng cụ thể.md",
-    "Ξ Meta/Bản mẫu/Dịch vụ/Giới thiệu dịch vụ.md",
-    "🧑‍🌾Ngành nghề cụ thể/Tài chính/Sinh trắc học giúp cho nhà nước kiểm soát tài sản của người dân tốt hơn.md",
-    "📦Nền kinh tế hàng hoá/Kinh tế học tâm lý/Người có tư duy tổng bằng 0 cao hơn thường ủng hộ các cơ chế phân phối lại thu nhập, chính sách ưu đãi theo chủng tộc hoặc giới, và chính sách hạn chế nhập cư.md",
-    "Ξ Meta/Bản mẫu/Dịch vụ/Tài khoản ngân hàng.md",
-    "Ξ Thiết lập/Danh sách tất cả các tag.md",
-    "Ξ Meta/Nguồn/Nguồn.md",
-    "Ξ Meta/Danh sách bài viết.md",
-    "Ξ Meta/Sửa gần đây.md",
-    "Ξ Thiết lập/Tất cả các ảnh.base",
-    "Ξ Meta/vault-stats.json",
-    "Ξ Meta/Khái niệm/Tín dụng/Vay, nợ/Thẻ tín dụng.md",
-    "Ξ Meta/Khái niệm/Tín dụng/Vay, nợ/Đáo, rút thẻ tín dụng.md",
-    "Ξ Meta/Khái niệm/Tín dụng/Vay, nợ/Thế chấp.md",
-    "Ξ Meta/Khái niệm/Tín dụng/Vay, nợ",
-    "Ξ Meta/Khái niệm/Nhà nước/Luật",
-    "Ξ Meta/Khái niệm/Kiếm tiền/Không liêm chính",
-    "Ξ Meta/Khái niệm/Kinh tế học/Kinh tế vĩ mô",
-    "Ξ Meta/Khái niệm/Tâm lý",
-    "Ξ Meta/Khái niệm/Tài sản",
-    "Ξ Meta/Khái niệm/Tín dụng",
-    "Ξ Meta/Khái niệm/Nhà nước",
-    "Ξ Thiết lập/Ảnh/Nhật/Bảo hỉểm/Chứng chỉ đại lý bảo hiểm.png",
-    "Ξ Thiết lập/Ảnh/Công ty/Bảo hiểm/Hợp đồng FWD (tóm tắt).png",
-    "Ξ Thiết lập/Ảnh/Nhật/Ngân hàng/HDBank Nhật.jpg",
-    "Ξ Thiết lập/Ảnh/Nhật/Ngân hàng/SeABank Nhật.jpeg",
-    "Ξ Thiết lập/Ảnh/Nhật/Ngân hàng/NCB Nhật.jpg",
-    "Ξ Thiết lập/Ảnh/Pasted image 20261028123308.png",
-    "Ξ Thiết lập/Ảnh/Nhật/Bảo hỉểm/Pasted image 20261028123256.png",
-    "Ξ Thiết lập/Ảnh/Nhật/Bảo hỉểm/Pasted image 20261028123308.png",
-    "Ξ Thiết lập/Ảnh/Nhật/Bảo hỉểm/Pasted image 20261028123204.png",
-    "Ξ Thiết lập/Ảnh/Pasted image 20261028123256.png",
-    "📐 Dự án/Công cụ cho hệ sinh thái/Nền kinh tế tri thức.canvas",
-    "Untitled.canvas"
+    "📐Dự án/Xây dựng các nhóm tương trợ nhau/Ăn bám gia đình.md",
+    "📐Dự án/Xây dựng hệ thống kinh tế mới/AMAP.md",
+    "📐Dự án/Xây dựng các nhóm tương trợ nhau/Lập nhóm sống chung nhà.md",
+    "📐Dự án/Xây dựng các nhóm tương trợ nhau/Xây dựng các nhóm tương trợ nhau.md",
+    "🎁Phát triển bền vững. Các nền kinh tế thay thế/Giải pháp/Tài chính vi mô, tài chính thay thế/❓Câu hỏi về tài chính vi mô.md",
+    "📐Dự án/Xây dựng hệ thống kinh tế mới/Làm sao để không phải đòi hỏi người tiếp cận các tài nguyên của mình phải trả tiền mà vẫn đủ sống.md",
+    "📐Dự án/Giúp nhau kiếm tiền/Câu hỏi thu thập ý kiến về việc tổ chức các buổi workshop đáp ứng nhu cầu các tổ chức và hỗ trợ kiếm khách hàng tiềm năng cho người bán hàng.md",
+    "📐Dự án/Ξ Người chơi/Lý Minh Nhật/Ý tưởng kiếm tiền từ Nhật.md",
+    "📐Dự án/Ξ Người chơi/Lý Minh Nhật/Lý Minh Nhật.md",
+    "📐Dự án/Giúp nhau kiếm tiền/Làm sao để một người thấy công việc hấp dẫn hơn.md",
+    "📐Dự án/Xây dựng các nhóm tương trợ nhau/Người khuyết tật/Các câu hỏi về người khuyết tật.md",
+    "📐Dự án/Xây dựng các nhóm tương trợ nhau/Người khuyết tật/Tài nguyên hỗ trợ người khuyết tật.md",
+    "📐Dự án/Xây dựng các nhóm tương trợ nhau/Cùng đi chợ, nấu ăn chung.md",
+    "📐Dự án/Ξ Người chơi/Lý Minh Nhật/Các tài khoản và mã QR ngân hàng của Nhật.md",
+    "📐Dự án/Xây dựng các nhóm tương trợ nhau/~syncthing~Cùng đi chợ, nấu ăn chung.md.tmp",
+    "📜Tài nguyên/Ý tưởng kiếm tiền/Ý tưởng/Tự kinh doanh, đầu tư/Kết nối nhu cầu/Hệ thống thông tin/Kết nối nhu cầu di chuyển của người khuyết tật.md",
+    "🧑‍🌾Ngành nghề cụ thể/Khu vực 2/Vận tải, giao thông/Nên gọi lên tổng đài của tỉnh để đặt xe Phương Trang thay vì dùng app hay web.md",
+    "🏛️Thể chế, chính sách công, quản trị nhà nước ở Việt Nam/Chính sách phát quà 100.000 đồng qua chuyển khoản chỉ mất không tới một phần ngàn GDP mà lại giúp nhà nước có thêm quyền lực biểu tượng và hạ tầng.md",
+    "📜Tài nguyên/Ý tưởng kiếm tiền/Ý tưởng/Kiếm tiền nhanh/Học làm đại lý Bảo Việt.md",
+    "Ξ Thiết lập/Ảnh/Công ty/Bảo hiểm/Lịch đào tạo Bảo Việt 12-2026.png",
+    "Ξ Thiết lập/Ảnh/Công ty/Bảo hiểm/Lịch đào tạo Bảo Việt 6-2024.png",
+    "💸Hình thức kiếm tiền/Thiếu liêm chính. Phạm pháp/Mặt khách quan/Nguyên lý, bản chất hành vi/Lợi dụng sự thiếu hiểu biết của đối tượng.md",
+    "💸Hình thức kiếm tiền/Thiếu liêm chính. Phạm pháp/Mặt khách quan/Công cụ thực hiện, kênh tấn công, điều kiện hỗ trợ/Trên mạng/Công cụ kỹ thuật/Tự đống hóa thao tác trên nhiều điện thoại giả lập.md",
+    "💸Hình thức kiếm tiền/Thiếu liêm chính. Phạm pháp/Mặt khách quan/Công cụ thực hiện, kênh tấn công, điều kiện hỗ trợ/Trên mạng/Công cụ kỹ thuật/VPS.md",
+    "💸Hình thức kiếm tiền/Thiếu liêm chính. Phạm pháp/Mặt khách quan/Công cụ thực hiện, kênh tấn công, điều kiện hỗ trợ/Trên mạng/Công cụ kỹ thuật/Tài nguyên làm MMO.md",
+    "💸Hình thức kiếm tiền/Thiếu liêm chính. Phạm pháp/Mặt khách quan/Công cụ thực hiện, kênh tấn công, điều kiện hỗ trợ/Trên mạng/Công cụ kỹ thuật/Thuê SIM.md",
+    "💸Hình thức kiếm tiền/Thiếu liêm chính. Phạm pháp/Mặt khách quan/Nguyên lý, bản chất hành vi/Tội đồng phạm.md",
+    "💸Hình thức kiếm tiền/Thiếu liêm chính. Phạm pháp/Mặt khách quan/Cách thực hiện/Làm kết quả ảo/Các công việc/Đăng ký tài khoản hàng loạt.md",
+    "💸Hình thức kiếm tiền/Thiếu liêm chính. Phạm pháp/Mặt khách quan/Công cụ thực hiện, kênh tấn công, điều kiện hỗ trợ/Trên mạng/Công cụ kỹ thuật/Giả lập ngón tay thao tác điện thoại.md",
+    "📐Dự án/Xây dựng các nhóm tương trợ nhau/Người khuyết tật",
+    "📐Dự án/Giúp nhau kiếm tiền/Giúp nhân viên công ty đạt chỉ tiêu/Bảo hiểm/Kiếm khách/Người khuyết tật",
+    "📐Dự án/Giúp nhau kiếm tiền/Giúp nhau đạt KPI/Bảo hiểm/Kiếm khách/Sinh viên sắp ra trường",
+    "📐Dự án/Mạng kết nối nhu cầu/Nông nghiệp"
   ]
 }

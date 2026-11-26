@@ -22,7 +22,7 @@ Diễn đàn, hội thảo
 
 | Hình thức hỗ trợ                                                                                                                   | Điều kiện nhận hỗ trợ   |
 | ------------------------------------------------------------------------------------------------------------------------------------ | ------------------------- |
-| Đăng trên [[📜Tài nguyên/Giới thiệu dịch vụ/Giới thiệu dịch vụ\|Giúp nhau quảng cáo, giới thiệu dịch vụ]], [[Mạng kết nối nhu cầu]] | Không                   |
+| Đăng trên [[📜Tài nguyên/Giới thiệu dịch vụ/Giới thiệu dịch vụ\|Giúp nhau quảng cáo, giới thiệu dịch vụ]], [[Xây dựng các nhóm tương trợ nhau]] | Không                   |
 | Đăng trên [[Giúp nhau tuyển dụng]]                                                                                                 | Điền đầy đủ mẫu         |
 | Thông báo trên server Discord của Quả Cầu, Facebook Quả Cầu                                                                        | Trả lời hết các câu hỏi |
 

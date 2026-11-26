@@ -2,7 +2,7 @@
 share: true
 aliases:
   - thịnh kula
-updated: 2026-07-27T02:26
+updated: 2026-11-27T19:45
 created: 2025-11-19T11:43
 ---
 ## Sao việc về làm nông khó khăn đến mức vậy
@@ -32,9 +32,3 @@ kỹ năng sống + âm tiền: R&D + chuyên môn hóa?
 - Giúp người kế bên
 
 Giải trình, minh bạch cản trở việc giải ngân. [[Khả năng tiếp cận vốn quan trọng hơn giá vốn]]
-
-
-## [[Lập nhóm sống chung nhà]]
-[[Lập nhóm sống chung nhà]]
-
-cơ chế lừa là gì. Trước đó vẫn đi đổi đc

@@ -1,20 +1,18 @@
 ---
 created: 2023-05-26T14:51
-updated: 2026-11-17T15:31
+updated: 2026-11-17T17:13
 share: true
 ---
-## 10 ghi chú sửa gần đây
+## 10 ghi chú mới được sửa
 ```dataview
 List dateformat(file.mtime, "d MMM") 
-FROM ""
 SORT file.mtime DESC
 LIMIT 10
 ```
 
-## 10 ghi chú tạo gần đây
+## 10 ghi chú mới được tạo
 ```dataview
 List dateformat(file.ctime, "d MMM") 
-FROM ""
 SORT file.ctime DESC
-LIMIT 100
+LIMIT 10
 ```

@@ -10,4 +10,4 @@ Các thông tin, kiến thức, tài nguyên sẽ được tổng hợp một c�
 - [[Xây dựng thương hiệu tự động trên MXH]]
 - Thay đổi định kỳ đóng phí
 - [[📜Tài nguyên/Ý tưởng kiếm tiền/Ý tưởng/Ý tưởng|Một số ý tưởng kiếm tiền]]
-- [[Mạng kết nối nhu cầu]]
+- [[Xây dựng các nhóm tương trợ nhau]]
